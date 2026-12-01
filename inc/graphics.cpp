@@ -23,13 +23,8 @@ void Graphics::renderSkeleton(Skeleton *skeleton) {
 
     Vertex v_0, v_1;
 
-    //printf("s\n");
-    //printf("n: %d\n", l->n);
-
     for (int i = 0; i < l->n; i++){
-        //printf("i: %d\n", i);
         l_t = &l->l[i];
-        //printf("l: %d %d\n", l_t->node_start, l_t->node_end);
         v_0 = v[l_t->node_start];
         v_1 = v[l_t->node_end];
         SDL_RenderDrawLine(renderer, v_0.x, v_0.y, v_1.x, v_1.y);
