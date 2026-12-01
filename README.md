@@ -16,6 +16,22 @@ En este proyecto se utilizaron librerías estandar de C++, asi como la librería
 ./aterrizar
 ```
 
+**Instrucciones para Windows**
+Para construir
+```
+cmake --build build
+```
+
+El programa se encontrará en
+```
+./build/aterrizaje.exe
+```
+
+**Atención**
+En la versión para Windows es necesario dar click afuera de la ventana al abrir el programa,
+ de otro modo la nave desaparecerá.
+
+
 **Cómo operar**
 * Flecha arriba: Activar propulsor
 * Flechas izquirda-derecha: Girar la nave
