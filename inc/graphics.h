@@ -8,7 +8,7 @@
 #define SCREEN_HEIGHT 272
 
 typedef struct {
-    float x, y;
+    double x = 0, y = 0;
 } Vertex;
 
 typedef struct {

@@ -218,4 +218,4 @@ CMakeFiles/aterrizaje.dir/inc/graphics.cpp.o: \
  /usr/include/SDL2/SDL_version.h /usr/include/SDL2/SDL_locale.h \
  /usr/include/SDL2/SDL_misc.h /usr/include/malloc.h \
  /usr/include/SDL2/SDL_assert.h /usr/include/SDL2/SDL_rect.h \
- /usr/include/SDL2/SDL_render.h
+ /usr/include/SDL2/SDL_render.h /usr/include/c++/12/cstdio

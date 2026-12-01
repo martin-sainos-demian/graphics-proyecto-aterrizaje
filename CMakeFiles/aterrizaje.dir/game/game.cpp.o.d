@@ -220,4 +220,7 @@ CMakeFiles/aterrizaje.dir/game/game.cpp.o: \
  /usr/include/SDL2/SDL_misc.h /usr/include/malloc.h \
  /home/demma/Documents/code/escom/graphics/aterrizaje/game/../entity/ship.h \
  /home/demma/Documents/code/escom/graphics/aterrizaje/game/../entity/entity.h \
- /home/demma/Documents/code/escom/graphics/aterrizaje/game/../entity/../inc/graphics.h
+ /home/demma/Documents/code/escom/graphics/aterrizaje/game/../entity/../inc/graphics.h \
+ /home/demma/Documents/code/escom/graphics/aterrizaje/game/../entity/../inc/matrix.h \
+ /home/demma/Documents/code/escom/graphics/aterrizaje/game/../entity/../inc/graphics.h \
+ /home/demma/Documents/code/escom/graphics/aterrizaje/game/../entity/floor.h

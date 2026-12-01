@@ -3,12 +3,19 @@
 
 #include "../inc/graphics.h"
 #include "../entity/ship.h"
+#include "../entity/floor.h"
+
+typedef struct {
+    bool up, down, left, right;
+} Input;
 
 class Game {
     public:
         Graphics g;
 
         Ship ship;
+        Floor floor;
+        Input input;
 
         Game (SDL_Renderer *renderer);
 

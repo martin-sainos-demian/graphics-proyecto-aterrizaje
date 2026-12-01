@@ -218,4 +218,11 @@ CMakeFiles/aterrizaje.dir/entity/ship.cpp.o: \
  /usr/include/SDL2/SDL_render.h /usr/include/SDL2/SDL_shape.h \
  /usr/include/SDL2/SDL_system.h /usr/include/SDL2/SDL_timer.h \
  /usr/include/SDL2/SDL_version.h /usr/include/SDL2/SDL_locale.h \
- /usr/include/SDL2/SDL_misc.h /usr/include/malloc.h
+ /usr/include/SDL2/SDL_misc.h /usr/include/malloc.h \
+ /home/demma/Documents/code/escom/graphics/aterrizaje/entity/../inc/matrix.h \
+ /home/demma/Documents/code/escom/graphics/aterrizaje/entity/../inc/graphics.h \
+ /home/demma/Documents/code/escom/graphics/aterrizaje/entity/../game/game.h \
+ /home/demma/Documents/code/escom/graphics/aterrizaje/entity/../game/../inc/graphics.h \
+ /home/demma/Documents/code/escom/graphics/aterrizaje/entity/../game/../entity/ship.h \
+ /home/demma/Documents/code/escom/graphics/aterrizaje/entity/../game/../entity/floor.h \
+ /home/demma/Documents/code/escom/graphics/aterrizaje/entity/../game/../entity/entity.h

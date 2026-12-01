@@ -153,6 +153,30 @@ entity/entity.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/aterrizaje.dir/build.make CMakeFiles/aterrizaje.dir/entity/entity.cpp.s
 .PHONY : entity/entity.cpp.s
 
+entity/floor.o: entity/floor.cpp.o
+.PHONY : entity/floor.o
+
+# target to build an object file
+entity/floor.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aterrizaje.dir/build.make CMakeFiles/aterrizaje.dir/entity/floor.cpp.o
+.PHONY : entity/floor.cpp.o
+
+entity/floor.i: entity/floor.cpp.i
+.PHONY : entity/floor.i
+
+# target to preprocess a source file
+entity/floor.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aterrizaje.dir/build.make CMakeFiles/aterrizaje.dir/entity/floor.cpp.i
+.PHONY : entity/floor.cpp.i
+
+entity/floor.s: entity/floor.cpp.s
+.PHONY : entity/floor.s
+
+# target to generate assembly for a file
+entity/floor.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aterrizaje.dir/build.make CMakeFiles/aterrizaje.dir/entity/floor.cpp.s
+.PHONY : entity/floor.cpp.s
+
 entity/ship.o: entity/ship.cpp.o
 .PHONY : entity/ship.o
 
@@ -225,6 +249,30 @@ inc/graphics.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/aterrizaje.dir/build.make CMakeFiles/aterrizaje.dir/inc/graphics.cpp.s
 .PHONY : inc/graphics.cpp.s
 
+inc/matrix.o: inc/matrix.cpp.o
+.PHONY : inc/matrix.o
+
+# target to build an object file
+inc/matrix.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aterrizaje.dir/build.make CMakeFiles/aterrizaje.dir/inc/matrix.cpp.o
+.PHONY : inc/matrix.cpp.o
+
+inc/matrix.i: inc/matrix.cpp.i
+.PHONY : inc/matrix.i
+
+# target to preprocess a source file
+inc/matrix.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aterrizaje.dir/build.make CMakeFiles/aterrizaje.dir/inc/matrix.cpp.i
+.PHONY : inc/matrix.cpp.i
+
+inc/matrix.s: inc/matrix.cpp.s
+.PHONY : inc/matrix.s
+
+# target to generate assembly for a file
+inc/matrix.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/aterrizaje.dir/build.make CMakeFiles/aterrizaje.dir/inc/matrix.cpp.s
+.PHONY : inc/matrix.cpp.s
+
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -261,6 +309,9 @@ help:
 	@echo "... entity/entity.o"
 	@echo "... entity/entity.i"
 	@echo "... entity/entity.s"
+	@echo "... entity/floor.o"
+	@echo "... entity/floor.i"
+	@echo "... entity/floor.s"
 	@echo "... entity/ship.o"
 	@echo "... entity/ship.i"
 	@echo "... entity/ship.s"
@@ -270,6 +321,9 @@ help:
 	@echo "... inc/graphics.o"
 	@echo "... inc/graphics.i"
 	@echo "... inc/graphics.s"
+	@echo "... inc/matrix.o"
+	@echo "... inc/matrix.i"
+	@echo "... inc/matrix.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
