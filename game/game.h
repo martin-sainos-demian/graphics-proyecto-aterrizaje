@@ -6,7 +6,7 @@
 #include "../entity/floor.h"
 
 typedef struct {
-    bool up, down, left, right;
+    bool up = false, down = false, left = false, right = false;
 } Input;
 
 class Game {

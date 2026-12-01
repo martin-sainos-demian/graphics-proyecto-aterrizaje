@@ -5,7 +5,7 @@
 
 class Floor: public Entity {
     public:
-        Vertex speed;
+        Vertex speed = {0, 0};
 
         Floor ();
         Floor (Game *game);
