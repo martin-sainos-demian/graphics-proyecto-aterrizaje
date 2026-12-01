@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/aterrizaje.dir/main.cpp.o CMakeFiles/aterrizaje.dir/inc/graphics.cpp.o CMakeFiles/aterrizaje.dir/inc/matrix.cpp.o CMakeFiles/aterrizaje.dir/game/game.cpp.o CMakeFiles/aterrizaje.dir/entity/entity.cpp.o CMakeFiles/aterrizaje.dir/entity/floor.cpp.o CMakeFiles/aterrizaje.dir/entity/ship.cpp.o -o aterrizaje  /usr/lib/x86_64-linux-gnu/libSDL2.so

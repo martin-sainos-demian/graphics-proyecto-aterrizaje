@@ -1,3 +1,0 @@
-/home/demma/Documents/code/escom/graphics/aterrizaje/CMakeFiles/aterrizaje.dir
-/home/demma/Documents/code/escom/graphics/aterrizaje/CMakeFiles/edit_cache.dir
-/home/demma/Documents/code/escom/graphics/aterrizaje/CMakeFiles/rebuild_cache.dir
