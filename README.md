@@ -16,6 +16,11 @@ En este proyecto se utilizaron librerías estandar de C++, asi como la librería
 ./aterrizar
 ```
 
+**Cómo operar**
+* Flecha arriba: Activar propulsor
+* Flechas izquirda-derecha: Girar la nave
+* P: Pausa
+* Esc: Cerrar
 
 **Evidencias del funcionamiento**
 <br>
