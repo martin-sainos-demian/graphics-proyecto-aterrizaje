@@ -13,10 +13,11 @@ class Entity {
 
         double angle = 0.0f;
         Vertex trans = {0, 0};
-        Vertex centre;
-        Vertex centre_minus;
+        Vertex centre = {0, 0};
+        Vertex centre_minus = {0, 0};
 
-        Matrix2 matrix_r;
+        Matrix2 matrix_r = {{1.0, 0.0},
+            {0.0, 1.0}};
 
         Game *game;
 
